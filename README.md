@@ -1,1 +1,1 @@
-# ilk-Projem1https-kick.com-sercanzurna
+# ilk-Projem1https
